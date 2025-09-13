@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Web Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and base styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            background: rgba(0,0,0,0.6);
+            padding: 40px 20px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.7);
+            padding: 10px 0;
+            text-align: center;
+            backdrop-filter: blur(5px);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 15px;
+        }
+
+        nav li a {
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav li a:hover {
+            background-color: #4CAF50;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 60px;
+            background: rgba(0,0,0,0.5);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        section h2 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        form input, form textarea {
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: rgba(0,0,0,0.7);
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            backdrop-filter: blur(5px);
+        }
+
+        @media (max-width: 768px) {
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Awesome Web Page</h1>
+        <p>Learn HTML, CSS, and create amazing web pages!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Home</h2>
+            <p>This is the homepage of our awesome website. You can add text, images, links, and more to make your page interactive and visually appealing. Using gradients and background images can create a modern look without extra frameworks.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About</h2>
+            <p>We are a group of passionate developers learning web technologies. Our goal is to create clean and professional websites using only HTML and CSS. With practice, you can build websites that are fast, responsive, and visually stunning.</p>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Team Member">
+                    <h3>DHAN RAJ KUMAR</h3>
+                    <p>Frontend Developer passionate about creating interactive web experiences.</p>
+                    <button>Contact</button>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Team Member">
+                    <h3> SAI DIKSHITH</h3>
+                    <p>Backend Developer specializing in databases and server-side logic.</p>
+                    <button>Contact</button>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Team Member">
+                    <h3>SANTHOSHINI</h3>
+                    <p>UI/UX Designer focused on creating intuitive and beautiful designs.</p>
+                    <button>Contact</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Services</h2>
+            <p>We offer various web development services including:</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Web Design</h3>
+                    <p>Beautiful and responsive website designs tailored to your needs.</p>
+                </div>
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>Clean, fast, and efficient coding for front-end and back-end solutions.</p>
+                </div>
+                <div class="card">
+                    <h3>SEO Optimization</h3>
+                    <p>Improving website visibility and search engine ranking.</p>
+                </div>
+                <div class="card">
+                    <h3>Consulting</h3>
+                    <p>Expert advice on web technologies, frameworks, and best practices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <p>Explore our recent projects and creations:</p>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Project">
+                    <h3>Project 1</h3>
+                    <p>A modern website built for a local business.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Project">
+                    <h3>Project 2</h3>
+                    <p>An interactive portfolio website with stunning animations.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/300x200" alt="Project">
+                    <h3>Project 3</h3>
+                    <p>Landing page design for a marketing campaign.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Get in touch with us using the form below:</p>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Awesome Web Page. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
